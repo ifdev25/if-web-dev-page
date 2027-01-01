@@ -45,7 +45,7 @@ const fr = {
   skills: {
     eyebrow: "Approche",
     title: "Un site pro, sans y passer vos soirées",
-    lead: "Pas de site, ou un site daté ? Vos futurs clients vont voir ailleurs. Je m'occupe de tout pour que votre entreprise inspire confiance dès le premier coup d'œil.",
+    lead: "Pas de site, ou un site daté ? Vos futurs clients vont voir ailleurs. Création ou refonte, je m'occupe de tout pour que votre entreprise inspire confiance dès le premier coup d'œil.",
     orbit: "Compétences : React, Symfony, WordPress et outils d'IA",
     benefits: [
       { title: "Une image qui vous ressemble", text: "Logo, couleurs, visuels : une identité cohérente et mémorable, sur votre site comme sur vos flyers." },
@@ -72,7 +72,7 @@ const fr = {
         name: "Site vitrine",
         pitch: "Pour être trouvé et contacté en ligne.",
         price: "500 €",
-        items: ["1 à 5 pages sur mesure", "Adapté mobile, tablette et ordinateur", "Formulaire de contact", "Référencement (SEO) de base", "Hébergement configuré", "Optimisation vitesse et performance"],
+        items: ["1 à 5 pages sur mesure", "Refonte de votre site, si vous en avez déjà un", "Adapté mobile, tablette et ordinateur", "Formulaire de contact", "Référencement (SEO) de base", "Hébergement configuré", "Optimisation vitesse et performance"],
       },
       {
         name: "Web app & app mobile",
@@ -95,9 +95,8 @@ const fr = {
       { title: "Mise en ligne", text: "Hébergement, nom de domaine, référencement : je m'occupe de la technique, vous récoltez les contacts." },
     ],
   },
-  // ⚠ TÉMOIGNAGES FICTIFS (démo client) : NE PAS mettre en prod tant que ce ne sont pas de vrais avis.
-  // Publier de faux avis présentés comme réels = pratique commerciale trompeuse (Code de la consommation).
-  // Avec de vrais avis : remplacer `items` dans les trois langues.
+  // TODO : témoignages fictifs, laissés en prod provisoirement (choix du propriétaire, janvier 2027).
+  // À remplacer prochainement par de vrais avis : modifier `items` dans les trois langues.
   testimonials: {
     eyebrow: "Témoignages",
     title: "Ils m'ont fait confiance",
@@ -117,6 +116,7 @@ const fr = {
     title: "Vos questions, mes réponses",
     items: [
       { q: "Je n'ai ni logo ni textes, est-ce un problème ?", a: "Non. Je peux créer votre identité visuelle et rédiger des textes pensés pour vos clients. Vous n'avez qu'à me parler de votre métier." },
+      { q: "J'ai déjà un site, pouvez-vous le refaire ?", a: "Oui. On regarde ensemble ce qui fonctionne et ce qui freine vos clients, puis je refais le design, les textes et la version mobile. Pour un site vitrine, la refonte est au même tarif de départ qu'une création." },
       { q: "Combien de temps faut-il pour créer mon site ?", a: "Cela dépend du projet. Le délai est fixé ensemble dans le devis, avant de commencer." },
       { q: "L'hébergement et le nom de domaine sont-ils inclus ?", a: "Je m'occupe de leur mise en place, mais leurs frais annuels restent à votre charge et ne sont pas compris dans les tarifs affichés." },
       { q: "Puis-je payer en plusieurs fois ?", a: "Oui, le paiement en plusieurs fois sans frais est possible. On en convient ensemble au moment du devis." },
@@ -190,7 +190,7 @@ const en: Dict = {
   skills: {
     eyebrow: "Approach",
     title: "A professional website, without losing your evenings",
-    lead: "No website, or an outdated one? Your future customers go elsewhere. I handle everything so your business earns trust at first glance.",
+    lead: "No website, or an outdated one? Your future customers go elsewhere. New site or redesign, I handle everything so your business earns trust at first glance.",
     orbit: "Skills: React, Symfony, WordPress and AI tools",
     benefits: [
       { title: "A look that feels like you", text: "Logo, colours, visuals: a consistent, memorable identity, on your website and on your flyers." },
@@ -217,7 +217,7 @@ const en: Dict = {
         name: "Business website",
         pitch: "Get found and contacted online.",
         price: "€500",
-        items: ["1 to 5 custom pages", "Works on mobile, tablet and desktop", "Contact form", "Basic SEO", "Hosting set up", "Speed and performance optimisation"],
+        items: ["1 to 5 custom pages", "Redesign of your current site, if you have one", "Works on mobile, tablet and desktop", "Contact form", "Basic SEO", "Hosting set up", "Speed and performance optimisation"],
       },
       {
         name: "Web app & mobile app",
@@ -259,6 +259,7 @@ const en: Dict = {
     title: "Your questions, answered",
     items: [
       { q: "I have no logo and no copy. Is that a problem?", a: "Not at all. I can create your visual identity and write copy aimed at your customers. Just tell me about your trade." },
+      { q: "I already have a website. Can you redo it?", a: "Yes. We look together at what works and what puts customers off, then I redo the design, the copy and the mobile version. For a business website, a redesign starts at the same price as a new one." },
       { q: "How long does it take to build my website?", a: "It depends on the project. We agree on the timeline in the quote, before starting." },
       { q: "Are hosting and the domain name included?", a: "I set them up for you, but their yearly fees are paid by you and aren't included in the listed prices." },
       { q: "Can I pay in instalments?", a: "Yes, interest-free instalments are available. We agree on them together when drawing up the quote." },
@@ -330,7 +331,7 @@ const dz: Dict = {
   skills: {
     eyebrow: "واش نقدملك",
     title: "موقع احترافي، و انت تلاهى بخدمتك",
-    lead: "ما عندكش موقع، ولا عندك واحد قديم؟ الزبون يروح عند غيرك. أنا نتكفل بكلش، باه البيزنس تاعك يعطي الثقة من أول نظرة.",
+    lead: "ما عندكش موقع، ولا عندك واحد قديم؟ الزبون يروح عند غيرك. موقع جديد ولا تجديد القديم، أنا نتكفل بكلش، باه البيزنس تاعك يعطي الثقة من أول نظرة.",
     orbit: "المهارات: React، Symfony، WordPress و أدوات الذكاء الاصطناعي",
     benefits: [
       { title: "صورة تشبهلك", text: "لوقو، ألوان، تصاميم: هوية وحدة تبقى في بال الزبون، في الموقع، في الفيسبوك و في الفلايرز." },
@@ -357,7 +358,7 @@ const dz: Dict = {
         name: "موقع فيترين",
         pitch: "باه يلقاوك في Google و يعيطولك.",
         price: "20 000 DA",
-        items: ["من 1 حتى 5 صفحات على حسابك", "يمشي على التيليفون، الطابلات و الكمبيوتر", "فورمولار باه يتصلو بيك", "تظهر في Google (SEO أساسي)", "الاستضافة مضبوطة", "موقع خفيف و سريع"],
+        items: ["من 1 حتى 5 صفحات على حسابك", "نجدّدولك الموقع القديم، إذا عندك واحد", "يمشي على التيليفون، الطابلات و الكمبيوتر", "فورمولار باه يتصلو بيك", "تظهر في Google (SEO أساسي)", "الاستضافة مضبوطة", "موقع خفيف و سريع"],
       },
       {
         name: "ويب آب + تطبيق موبايل",
@@ -399,6 +400,7 @@ const dz: Dict = {
     title: "عندك سؤال؟ هاك الجواب",
     items: [
       { q: "ما عنديش لا لوقو لا نصوص، كاين مشكل؟", a: "لا، ماكان حتى مشكل. نصاوبلك اللوقو و الهوية البصرية و نكتبلك نصوص تهدر للزبائن تاعك. انت غير احكيلي على خدمتك." },
+      { q: "عندي موقع قديم، تقدر تعاودو؟", a: "إيه. نشوفو مع بعض واش راه يمشي و واش راه يهرّب الزبائن، و من بعد نعاودلك الديزاين، النصوص و النسخة تاع التيليفون. لموقع فيترين، التجديد يبدا بنفس سعر الموقع الجديد." },
       { q: "شحال يدّي الوقت باه يكمل الموقع؟", a: "على حسب المشروع. المدة نحددوها مع بعض في الدوفي، قبل ما نبداو." },
       { q: "الاستضافة و اسم الدومين داخلين في السعر؟", a: "أنا نتكفل نركّبهملك، بصح الخلاص تاعهم كل عام عليك و ماشي داخلين في الأسعار اللي راهي هنا." },
       { q: "نقدر نخلص بالتقسيط؟", a: "إيه، الخلاص بالتقسيط بلا زيادة ممكن. نتفاهمو عليه وقت الدوفي." },
