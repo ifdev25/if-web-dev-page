@@ -95,9 +95,8 @@ const fr = {
       { title: "Mise en ligne", text: "Hébergement, nom de domaine, référencement : je m'occupe de la technique, vous récoltez les contacts." },
     ],
   },
-  // ⚠ TÉMOIGNAGES FICTIFS (démo client) : NE PAS mettre en prod tant que ce ne sont pas de vrais avis.
-  // Publier de faux avis présentés comme réels = pratique commerciale trompeuse (Code de la consommation).
-  // Avec de vrais avis : remplacer `items` dans les trois langues.
+  // TODO : témoignages fictifs, laissés en prod provisoirement (choix du propriétaire, janvier 2027).
+  // À remplacer prochainement par de vrais avis : modifier `items` dans les trois langues.
   testimonials: {
     eyebrow: "Témoignages",
     title: "Ils m'ont fait confiance",
