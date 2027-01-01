@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Fugaz_One } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 /* Fugaz One (Google Fonts) — police du H1.
@@ -47,6 +48,7 @@ export default function RootLayout({
       </head>
       <body suppressHydrationWarning>
         {children}
+        <Analytics />
       </body>
     </html>
   );

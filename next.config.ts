@@ -10,6 +10,11 @@ const nextConfig: NextConfig = {
     // CSS (~6 Ko gzip) inliné dans le HTML : plus de requête bloquante avant le premier rendu
     inlineCss: true,
   },
+  // Liens d'annonces : /t/telegram, /t/facebook, /t/flyer… (nom libre) affichent /dz.
+  // L'URL reste /t/…, donc Vercel Analytics compte chaque annonce à part (panneau Pages).
+  async rewrites() {
+    return [{ source: "/t/:annonce", destination: "/dz" }];
+  },
   async headers() {
     return [
       // les polices ne changent jamais de contenu sous le même nom
